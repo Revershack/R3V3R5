@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Povestea lui R3V3R5</title>
-    <meta name="description" content="Jurnalul zilnic al hackerului R3V3R5: un capitol nou în fiecare zi.">
-    <link rel="stylesheet" href="styles.css?v=20261226-2">
+    <meta name="description" content="Jurnalul zilnic al hackerului R3V3R5: un capitol nou în fiecare zi, cu atelierul zilei și unelte Linux.">
+    <link rel="stylesheet" href="styles.css?v=20261226-3">
 </head>
 <body>
     <main class="content">
@@ -13,14 +13,27 @@
             <p class="terminal-line">$ ./povestea_lui_r3v3r5 --zi-de-zi</p>
             <h1>Povestea lui R3V3R5</h1>
             <p class="subtitle">Jurnalul unui hacker care învață să construiască, nu să distrugă.<br>Un capitol nou în fiecare zi.</p>
+            <nav class="meniu" aria-label="Meniu principal">
+                <button id="btn-poveste" type="button">📖 Povestea</button>
+                <button id="btn-atelier" type="button">🛠️ Atelierul zilei</button>
+                <button id="btn-capitole" type="button">📚 Toate capitolele</button>
+            </nav>
+            <div id="lista-capitole" class="lista-capitole" hidden></div>
         </header>
-        <section id="capitole" aria-label="Capitolele poveștii"></section>
+
+        <section id="capitole" aria-label="Capitolul curent"></section>
+
+        <nav class="navigare-capitole" aria-label="Navigare între capitole">
+            <button id="btn-anterior" type="button">⬅ Capitolul anterior</button>
+            <button id="btn-urmator" type="button">Capitolul următor ➡</button>
+        </nav>
+
         <footer>
             <p>„Cunoașterea e putere. Puterea fără reguli e doar zgomot.”</p>
-            <p class="small">Capitol nou zilnic, seara. Semnalul continuă…</p>
+            <p class="small">Capitol nou zilnic, seara. Codul uneltelor trăiește în repo-ul <a href="https://github.com/Revershack/codes">codes</a>. Semnalul continuă…</p>
         </footer>
     </main>
-    <script src="capitole.js?v=20261226-2"></script>
-    <script src="script.js?v=20261226-2"></script>
+    <script src="capitole.js?v=20261226-3"></script>
+    <script src="script.js?v=20261226-3"></script>
 </body>
 </html>
