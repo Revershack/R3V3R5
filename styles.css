@@ -69,6 +69,44 @@ article.capitol blockquote {
     color: #baffc9;
 }
 
+.atelier {
+    border-top: 1px dashed rgba(0, 255, 90, 0.5);
+    margin-top: 24px;
+    padding-top: 18px;
+}
+
+.atelier h3 {
+    font-family: Consolas, "Courier New", monospace;
+    color: #00ff5a;
+}
+
+.atelier h4 { color: #baffc9; margin-bottom: 6px; }
+
+.atelier pre {
+    background: rgba(0, 0, 0, 0.85);
+    border: 1px solid rgba(0, 255, 90, 0.35);
+    border-radius: 10px;
+    padding: 16px;
+    overflow-x: auto;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.atelier code {
+    font-family: Consolas, "Courier New", monospace;
+    color: #a6ffb8;
+}
+
+.atelier .folosire {
+    font-family: Consolas, "Courier New", monospace;
+    background: rgba(0, 255, 90, 0.08);
+    border-radius: 8px;
+    padding: 10px 14px;
+    white-space: pre-wrap;
+}
+
+.atelier .lectie { color: #ffe9a8; }
+
 .va-urma {
     text-align: center;
     font-family: Consolas, "Courier New", monospace;

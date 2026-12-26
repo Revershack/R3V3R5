@@ -59,6 +59,53 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
 
+        // Atelierul zilei: unealta creată de R3V3R5, cu tutorial
+        if (capitol.unealta) {
+            const u = capitol.unealta;
+            const sectiune = document.createElement('section');
+            sectiune.className = 'atelier';
+
+            const h3 = document.createElement('h3');
+            h3.textContent = `🛠️ Atelierul zilei: ${u.titlu}`;
+            sectiune.appendChild(h3);
+
+            const intro = document.createElement('p');
+            intro.textContent = u.intro;
+            sectiune.appendChild(intro);
+
+            const pre = document.createElement('pre');
+            const code = document.createElement('code');
+            code.textContent = u.cod;
+            pre.appendChild(code);
+            sectiune.appendChild(pre);
+
+            const h4 = document.createElement('h4');
+            h4.textContent = 'Cum funcționează, pas cu pas';
+            sectiune.appendChild(h4);
+
+            const lista = document.createElement('ol');
+            for (const pas of u.explicatie) {
+                const li = document.createElement('li');
+                li.textContent = pas;
+                lista.appendChild(li);
+            }
+            sectiune.appendChild(lista);
+
+            const folosire = document.createElement('p');
+            folosire.className = 'folosire';
+            folosire.textContent = u.folosire;
+            sectiune.appendChild(folosire);
+
+            if (u.lectie) {
+                const lectie = document.createElement('p');
+                lectie.className = 'lectie';
+                lectie.textContent = `🎓 Lecția profesorului: ${u.lectie}`;
+                sectiune.appendChild(lectie);
+            }
+
+            article.appendChild(sectiune);
+        }
+
         const urma = document.createElement('p');
         urma.className = 'va-urma';
         urma.textContent = '— Va urma —';
