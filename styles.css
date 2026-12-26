@@ -160,7 +160,14 @@ button:disabled { opacity: 0.35; cursor: default; }
     flex-wrap: wrap;
     gap: 8px;
     justify-content: center;
-    margin-top: 14px;
+    margin: 14px auto 0;
+    max-width: 640px;
+    max-height: 240px;
+    overflow-y: auto;
+    padding: 14px;
+    background: rgba(0, 12, 0, 0.85);
+    border: 1px solid rgba(0, 255, 90, 0.4);
+    border-radius: 14px;
 }
 
 .lista-capitole button { font-size: 0.9rem; padding: 8px 14px; }
